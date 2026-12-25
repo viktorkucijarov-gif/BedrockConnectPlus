@@ -11,7 +11,6 @@ jobs:
 
       - name: Extract project
         run: unzip -q BedrockConnectPlus-phone-build-1.zip -d source
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
